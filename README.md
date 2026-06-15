@@ -1,16 +1,15 @@
-## Hi there 👋
 
-<!--
-**Nawelbenbachir/Nawelbenbachir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Salut, moi c'est Nawel ! 👋
 
-Here are some ideas to get you started:
+Actuellement en deuxième année de BTS SIO (option SLAM) et future étudiante en école d'ingénieur informatique en apprentissage.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Alternante Développeuse chez I.D.E.F.I.X (développement de logiciels de gestion)
+- 🚀 Passionnée par le développement Web, la gestion de projet et l'architecture logicielle
+- 🔒 Très sensibilisée aux problématiques de sécurité et à la conformité RGPD
+
+### 🛠️ Mes Compétences & Outils
+- **Langages :** PHP, JavaScript, WLanguage (WinDev), HTML5 / CSS3, SQL
+- **Frameworks & Outils :** Laravel, Git, Linux
+
+### 📁 Projets Principaux
+- **WebGestion :** Version web d'un outil de gestion (Projet avec Laravel / PHP / MySQL).
