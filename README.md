@@ -1,7 +1,7 @@
 
 # Salut, moi c'est Nawel ! 👋
 
-Actuellement en deuxième année de BTS SIO (option SLAM) et future étudiante en école d'ingénieur informatique en apprentissage.
+Diplômée d'un BTS SIO (option SLAM) et future étudiante en école d'ingénieur informatique en apprentissage.
 
 - 💼 Alternante Développeuse chez I.D.E.F.I.X (développement de logiciels de gestion)
 - 🚀 Passionnée par le développement Web, la gestion de projet et l'architecture logicielle
