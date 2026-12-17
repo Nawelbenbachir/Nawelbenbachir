@@ -16,9 +16,9 @@ Diplômée d'un BTS SIO (option SLAM) et future étudiante en école d'ingénieu
 
   [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nawelbenbachir&show_icons=true&theme=radical&hide_border=true&locale=fr)](https://github.com/Nawelbenbachir)
  
-[![GitHub Streak](https://streak-stats.demolab.com?user=Esabrina77&theme=radical&hide_border=true&locale=fr)](https://github.com/Nawelbenbachir)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Nawelbenbachir&theme=radical&hide_border=true&locale=fr)](https://github.com/Nawelbenbachir)
  
-[![GitHub Profile Summary Cards](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Esabrina77&theme=radical&locale=fr)](https://github.com/Nawelbenbachir)
+[![GitHub Profile Summary Cards](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nawelbenbachir&theme=radical&locale=fr)](https://github.com/Nawelbenbachir)
  
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nawelbenbachir&layout=normal&card_width=1000&hide_border=true&theme=chartreuse-dark&langs_count=10&locale=fr)
  
